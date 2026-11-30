@@ -30,13 +30,3 @@ Use Postman or the VS Code "Thunder Client" extension:
 2. POST `/api/notes` with header `Authorization: Bearer <token>` and JSON `{"title":"First note","content":"Hello"}`.
 3. GET `/api/notes` with the same header to see your notes.
 
-## Push to GitHub
-```
-git init
-git add .
-git commit -m "Add Notes API"
-git branch -M main
-git remote add origin https://github.com/Akshayaa2506/notes-api.git
-git push -u origin main
-```
-Never upload your `.env` file (it is already in `.gitignore`).
